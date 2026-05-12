@@ -1,0 +1,10 @@
+{
+  "scene_id": "s01",
+  "prompt": "Opening shot",
+  "duration_seconds": 5,
+  "model": "veo-sim-v1",
+  "applied_seed": 8201943,
+  "style_preset": "cinematic",
+  "style_strength": 0.88,
+  "character_consistency": {}
+}

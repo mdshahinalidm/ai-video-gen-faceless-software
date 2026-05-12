@@ -1,0 +1,31 @@
+{
+  "project_id": "smoke_demo",
+  "segments": [
+    {
+      "scene_id": "s01",
+      "prompt": "Opening shot",
+      "duration_seconds": 5,
+      "model": "veo-sim-v1",
+      "applied_seed": 8201943,
+      "style_preset": "cinematic",
+      "style_strength": 0.88,
+      "character_consistency": {}
+    },
+    {
+      "scene_id": "s02",
+      "prompt": "Narrator closeup",
+      "duration_seconds": 7,
+      "model": "veo-sim-v1",
+      "applied_seed": 1962159846,
+      "style_preset": "cinematic",
+      "style_strength": 0.88,
+      "character_consistency": {
+        "narrator": {
+          "lock_face": 0.97,
+          "lock_wardrobe": 0.93,
+          "lock_pose": 0.7
+        }
+      }
+    }
+  ]
+}
